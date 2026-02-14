@@ -6,6 +6,13 @@ Final layout PCB design in Eagle CAD.
 
 Custom PCB design project - final layout iteration.
 
+## Preview
+
+### 3D PCB View
+![3D PCB](layout final-3d.png)
+
+### Schematic
+![Schematic](layout final-schematic.png)
 ## Design Files
 
 - `layout final.brd` - Eagle PCB board layout  
